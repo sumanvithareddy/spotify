@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Login & Sign Up</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+        <h1>Spotify</h1>
+        <p>Millions of songs.<br>Free on Spotify.</p>
+    </div>
+
+    <div class="right-panel">
+
+        <input type="radio" id="login" name="tab" checked>
+        <input type="radio" id="signup" name="tab">
+
+        <div class="tabs">
+            <label for="login">Login</label>
+            <label for="signup">Sign Up</label>
+        </div>
+
+        <!-- Login Form -->
+        <div class="form login-form">
+            <h2>Welcome Back</h2>
+
+            <input type="email" placeholder="Email Address">
+            <input type="password" placeholder="Password">
+
+            <button>Login</button>
+
+            <a href="#">Forgot Password?</a>
+
+            <div class="social-buttons">
+                <button class="google">Google</button>
+                <button class="github">GitHub</button>
+            </div>
+        </div>
+
+        <!-- Sign Up Form -->
+        <div class="form signup-form">
+
+            <h2>Create Account</h2>
+
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email Address">
+            <input type="password" placeholder="Password">
+            <input type="password" placeholder="Confirm Password">
+
+            <button>Create Account</button>
+
+            <p>Already have an account? Click Login above.</p>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="login.js"></script>
+</body>
+</html
